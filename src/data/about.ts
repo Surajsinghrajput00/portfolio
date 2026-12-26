@@ -1,7 +1,2 @@
-export const about = [
-  "I'm a Full Stack MERN Developer, building with MongoDB, Express.js, React and Node.js.",
-  "I currently doing my btech degree from parul university vadadra gujarat.",
-  "I'm interested in AI-powered applications, full-stack development and system design.",
-  "", // your development journey, in your own words
-  "", // your career goal
+export const about = ["I am a B.Tech student specializing in Artificial Intelligence and Data Science at Parul University. I am passionate about technology, software development, and problem-solving. I enjoy learning new skills, exploring innovative ideas, and building practical projects. I have a strong interest in Python, Java, SQL, and Artificial Intelligence. My goal is to become a skilled software engineer and develop meaningful solutions that solve real-world problems.", 
 ];
